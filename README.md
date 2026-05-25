@@ -228,7 +228,15 @@ Most of the functions that we have re-exported expected `*chaincfg.Params` as an
 1. Install Docker
 2. Install Docker Compose
 3. Run Docker
-4. Run `./test.sh`
+4. Clone with submodules, or initialize them in an existing checkout:
+
+```sh
+git submodule update --init --recursive
+```
+
+5. Run `./test.sh`
+
+The test script also initializes submodules when it is run inside a Git checkout.
 
 Example output:
 
